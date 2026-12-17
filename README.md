@@ -1,2 +1,2 @@
 # miri-desktop-pet-installers
-Instal
+Its so you geta notification when update available
